@@ -2,3 +2,8 @@
   <summary> Code Review </summary>
   <iframe width="560" height="312" src="https://youtube.com/embed/ixw_NPiM1Ew" title="Capstone Code Review" frameborder="0" allowfullscreen></iframe>
 </details>
+
+<details>
+  <summary> Category One Enhancement </summary>
+  (./WPFRegisterStudent_Enhanced)
+</details>
