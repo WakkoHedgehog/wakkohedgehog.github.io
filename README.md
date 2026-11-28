@@ -5,5 +5,5 @@
 
 <details>
   <summary> Category One Enhancement </summary>
-  [WPF Registration Application](./WPFRegisterStudent)
+  [WPF Registration Application](https://github.com/WakkoHedgehog/wakkohedgehog.github.io/tree/main/WPFRegisterStudent)
 </details>
