@@ -5,5 +5,5 @@
 
 <details>
   <summary> Category One Enhancement </summary>
-  (./WPFRegisterStudent_Enhanced)
+  (./WPFRegisterStudent)
 </details>
