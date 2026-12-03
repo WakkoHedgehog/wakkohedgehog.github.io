@@ -12,11 +12,11 @@
 
   <details>
     <summary> Category Two Enhancement </summary>
-    
+    <a href="https://github.com/WakkoHedgehog/wakkohedgehog.github.io/tree/main/WPFRegisterStudent_Milestone_Three_Enhanced">WPF Desktop Application</a>
   </details>
   
   <details>
   <summary> Category Three Enhancement </summary>
-  
+  <a href="https://github.com/WakkoHedgehog/wakkohedgehog.github.io/tree/main/WPFRegisterStudent_Milestone_Four_Enhanced">WPF Desktop Application</a>
   </details>
 </details>
