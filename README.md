@@ -1,9 +1,22 @@
 <details>
-  <summary> Code Review </summary>
-  <iframe width="560" height="312" src="https://youtube.com/embed/ixw_NPiM1Ew" title="Capstone Code Review" frameborder="0" allowfullscreen></iframe>
-</details>
+  <summary> Capstone </summary>
+    <details>
+      <summary> Code Review </summary>
+      <iframe width="560" height="312" src="https://youtube.com/embed/ixw_NPiM1Ew" title="Capstone Code Review" frameborder="0" allowfullscreen></iframe>
+    </details>
 
-<details>
-  <summary> Category One Enhancement </summary>
-  <a href="https://github.com/WakkoHedgehog/wakkohedgehog.github.io/tree/main/WPFRegisterStudent">WPF Desktop Appication</a>
+  <details>
+    <summary> Category One Enhancement </summary>
+    <a href="https://github.com/WakkoHedgehog/wakkohedgehog.github.io/tree/main/WPFRegisterStudent">WPF Desktop Appication</a>
+  </details>
+
+  <details>
+    <summary> Category Two Enhancement </summary>
+    
+  </details>
+  
+  <details>
+  <summary> Category Three Enhancement </summary>
+  
+  </details>
 </details>
