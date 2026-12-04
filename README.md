@@ -14,7 +14,7 @@
   <details>
     <summary> Category Two Enhancement </summary>
     <a href="https://github.com/WakkoHedgehog/wakkohedgehog.github.io/tree/main/WPFRegisterStudent_Milestone_Three_Enhanced">WPF Desktop Application</a>
-    <a href="https://github.com/WakkoHedgehog/wakkohedgehog.github.io/blob/main/Milestone%20Threee%20Narrative.docx">Enhancement Narrative</a>
+    <a href="https://github.com/WakkoHedgehog/wakkohedgehog.github.io/blob/main/Milestone%20Three%20Narrative.docx">Enhancement Narrative</a>
   </details>
   
   <details>
