@@ -5,6 +5,10 @@
        <a href="https://github.com/WakkoHedgehog/wakkohedgehog.github.io/blob/main/Self%20Assessment.docx">Self Assessment</a>
     </details>
     <details>
+      <summary> Original Project </summary>
+       <a href="https://github.com/WakkoHedgehog/wakkohedgehog.github.io/blob/main/WPFRegisterStudent_Original">Original WPF Desktop Application</a>
+    </details>
+    <details>
       <summary> Code Review </summary>
       <iframe width="560" height="312" src="https://youtube.com/embed/ixw_NPiM1Ew" title="Capstone Code Review" frameborder="0" allowfullscreen></iframe>
     </details>
