@@ -3,7 +3,7 @@
     <details>
       <summary> Self Assessment </summary>
       This is my Self-Assessment paper.<br>
-      <a href="https://github.com/WakkoHedgehog/wakkohedgehog.github.io/blob/main/Self%20Assessment.docx">Self Assessment</a>
+      <a href="https://github.com/WakkoHedgehog/CS499/blob/main/Self%20Assessment.docx">Self Assessment</a>
     </details>
     <details>
       <summary> Original Project </summary>
