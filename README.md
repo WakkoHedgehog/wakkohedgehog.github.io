@@ -1,5 +1,5 @@
 Aspiring C#/.NET Developer with a B.S. in Computer Science (December 2026).
-<details>
+<details open>
   <summary> Capstone </summary>
     <details>
       <summary> Self Assessment </summary>
