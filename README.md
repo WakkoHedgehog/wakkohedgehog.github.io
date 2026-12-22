@@ -1,4 +1,4 @@
-Aspiring C#/.NET Developer with a B.S. in Computer Science (December 2026).
+Aspiring C#/.NET Developer with a B.S. in Computer Science (January 2027).
 <details open>
   <summary> Capstone </summary>
     <details>
