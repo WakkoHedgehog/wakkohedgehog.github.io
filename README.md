@@ -4,7 +4,7 @@ Aspiring C#/.NET Developer with a B.S. in Computer Science (December 2026).
     <details>
       <summary> Self Assessment </summary>
       This is my Self-Assessment paper.<br>
-      <a href="https://github.com/WakkoHedgehog/CS499/blob/main/Self%20Assessment.docx">Self Assessment</a>
+      <a href="https://github.com/WakkoHedgehog/CS499/blob/main/SelfAssessment.md">Self Assessment</a>
     </details>
     <details>
       <summary> Original Project </summary>
@@ -23,7 +23,7 @@ Aspiring C#/.NET Developer with a B.S. in Computer Science (December 2026).
     to have the UI elements display the correct data. I also took the course list
     and put it inside of an array in a custom CourseList class. Then I called that class and array to populate the ComboBox element with the courses using a foreach loop.<br>
     <a href="https://github.com/WakkoHedgehog/CS499/tree/main/WPFRegisterStudent_Milestone_Two_Enhanced/WPFRegisterStudent">WPF Desktop Application</a><br>
-    <a href="https://github.com/WakkoHedgehog/CS499/blob/main/Milestone%20Two%20Narrative.docx">Enhancement Narrative</a>
+    <a href="https://github.com/WakkoHedgehog/CS499/blob/main/MilestoneTwoNarrative.md">Enhancement Narrative</a>
   </details>
 
   <details>
@@ -31,7 +31,7 @@ Aspiring C#/.NET Developer with a B.S. in Computer Science (December 2026).
     I took the feedback from my instructor from the first enhancement and added MSTests to test and verify the correct strings are displayed and to ensure the correct prerequisite course is selected. I added a Dictionary in the Course class to set the prerequisite courses.
     Then I created a method inside the register button to check the selected courses for a prerequisite course. If there is one then the program wouldn't add that course and would notify the user to select the prerequisite course instead.<br>
     <a href="https://github.com/WakkoHedgehog/CS499/tree/main/WPFRegisterStudent_Milestone_Three_Enhanced">WPF Desktop Application</a><br>
-    <a href="https://github.com/WakkoHedgehog/CS499/blob/main/Milestone%20Three%20Narrative.docx">Enhancement Narrative</a>
+    <a href="https://github.com/WakkoHedgehog/CS499/blob/main/MilestoneThreeNarrative.md">Enhancement Narrative</a>
   </details>
   
   <details>
@@ -39,6 +39,6 @@ Aspiring C#/.NET Developer with a B.S. in Computer Science (December 2026).
   I considered using the feedback from Enhancement Two of adding a prerequisite chain and detecting if the user has completed a course instead of just checking for registered courses. That is a feature I could potentially add later on. I did add an SQLite database to store the registered course list when the register button is clicked.
   Then when the program is loaded up, it will load the database and display the saved course list inside of the ComboBox.<br>
   <a href="https://github.com/WakkoHedgehog/CS499/tree/main/WPFRegisterStudent_Milestone_Four_Enhanced">WPF Desktop Application</a><br>
-  <a href="https://github.com/WakkoHedgehog/CS499/blob/main/Milestone%20Four%20Narrative.docx">Enhancement Narrative</a>
+  <a href="https://github.com/WakkoHedgehog/CS499/blob/main/MilestoneFourNarrative.md">Enhancement Narrative</a>
   </details>
 </details>
